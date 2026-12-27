@@ -63,7 +63,7 @@ data:
 known_check:
   date: "2026-12-27"
   sources: ["SIMBAD snapshot (October 2026)", "VizieR and IPAC SPICY", "NASA/IPAC NED", "Dobashi 2011", "Magakian 2003", "HASH V/163", "PlanetaryNebulae.net", "OpenAlex", "Zenodo", "ExoFOP", "arXiv (partial)", "Skydex"]
-  result: "Known sources include SPICY 1992 (2MASS J08554417-4418455), SPICY 1993 and DOBASHI 5412. NED returns WISEA J085544.18-441845.4, the AllWISE counterpart listed for SPICY 1992. NED physical type and redshift are blank. No explicit prior identification of this arc found in the material checked. OpenAlex and Zenodo text searches used coordinate fragments and source IDs with SPICY positive controls. Inspected ExoFOP TIC 30244230 and 30244235. ExoFOP coordinate input failed, some arXiv queries hit rate limits and live SIMBAD and Gaia DR3 checks were unavailable. Used the SIMBAD snapshot and Gaia DR3 via VizieR. These checks cannot exclude prior recognition under other names or in figures."
+  result: "Known sources include SPICY 1992 (2MASS J08554417-4418455), SPICY 1993 and DOBASHI 5412. NED returns WISEA J085544.18-441845.4, the AllWISE counterpart listed for SPICY 1992. NED physical type and redshift are blank. No explicit prior identification of this arc found in the material checked. OpenAlex and Zenodo text searches used coordinate fragments and source IDs with SPICY positive controls. Inspected ExoFOP TIC 30244230 and 30244235. ExoFOP coordinate input failed, some arXiv queries hit rate limits and live SIMBAD was unavailable. Used the SIMBAD snapshot and Gaia DR3 via VizieR. A retry of the live Gaia DR3 check returned no source within 15 arcsec of the midpoint. These checks cannot exclude prior recognition under other names or in figures."
 reported_to: "not yet"
 ---
 
